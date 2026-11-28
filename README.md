@@ -13,13 +13,16 @@
 
 ---
 
-## Current Skills
+## Technical Skills
 
-- Python
-- Linux / Bash
-- Git / GitHub
-- Shell Scripting
-- HTML / CSS
+| Category | Skills |
+|---|---|
+| Programming | Python |
+| Operating System | Linux, Ubuntu |
+| Scripting | Bash, Shell Scripting |
+| Version Control | Git, GitHub |
+| Web Development | HTML, CSS |
+| Tools | VS Code |
 
 ---
 
